@@ -13745,8 +13745,8 @@
 85.217.140.18
 #November 28 - Hans SDP# 154050 Network Sweep
 45.135.193.159
-
-
+#November 29 - Hans SDP# 154064 Network Sweep
+85.217.140.39
 
 
 
