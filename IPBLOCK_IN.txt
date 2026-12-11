@@ -13831,8 +13831,11 @@
 171.243.150.64
 #December 10 - Hans SDP# 155162 Network Sweep
 3.85.167.23
-
-
+#Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html
+166.88.100.226
+13.193.195.208
+96.126.191.254
+107.149.105.246
 
 
 
