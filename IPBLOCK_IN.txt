@@ -13878,6 +13878,8 @@
 85.217.149.30
 #December 22 - Ward SDP# 156306 Network Sweep
 3.88.11.175
+#December 22 - Ward SDP# 156299 Network Sweep
+104.223.62.198
 #December 23 - Ward SDP# 156329 Network Sweep
 27.79.46.126
 #December 23 - Ward SDP# 156327 Network Sweep
